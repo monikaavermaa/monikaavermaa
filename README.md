@@ -1,13 +1,13 @@
-<img src="assets/banner.svg" width="100%" alt="Monika Verma banner"/>
+<img src="banner.svg" width="100%" alt="Monika Verma banner"/>
 
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/monika-verma-5174b7407"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://www.instagram.com/moniieekaa/"><img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:monaa222005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-<h3>Hey there! I'm Monika 👋</h3>
+<h3>Hey there! I'm Monika</h3>
 
 <table>
 <tr>
@@ -25,12 +25,12 @@ When I'm not coding, I'm designing fest posters 🎨 or out with my camera 📷.
 
 </td>
 <td width="35%" align="center">
-<img src="assets/me.png" width="170" alt="Illustration of Monika"/>
+<img src="me.png" width="170" alt="Illustration of Monika"/>
 </td>
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%"/>
+<img src="divider.svg" width="100%"/>
 
 ### 🛠️ Toolbox
 
@@ -45,4 +45,4 @@ When I'm not coding, I'm designing fest posters 🎨 or out with my camera 📷.
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=monikaavermaa&layout=compact&theme=transparent&hide_border=true&title_color=c9575e&text_color=c9d1d9"/>
 </p>
 
-<img src="assets/divider.svg" width="100%"/>
+<img src="divider.svg" width="100%"/>
